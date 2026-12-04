@@ -63,27 +63,29 @@
 ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white) ![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white) ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
 
 **Core CS:**<br/>
-![DSA](https://img.shields.io/badge/Data_Structures_&_Algorithms-4B5563?style=flat-square) ![DBMS](https://img.shields.io/badge/DBMS-4B5563?style=flat-square) ![Computer Networks](https://img.shields.io/badge/Computer_Networks-4B5563?style=flat-square) ![Distributed Systems](https://img.shields.io/badge/Distributed_Systems-4B5563?style=flat-square)
+![DSA](https://img.shields.io/badge/Data_Structures_&_Algorithms-4B5563?style=flat-square) ![DBMS](https://img.shields.io/badge/DBMS-4B5563?style=flat-square) ![Operating Systems](https://img.shields.io/badge/Operating_Systems-4B5563?style=flat-square) ![Computer Networks](https://img.shields.io/badge/Computer_Networks-4B5563?style=flat-square) ![Distributed Systems](https://img.shields.io/badge/Distributed_Systems-4B5563?style=flat-square)
 
 ### GitHub stats
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=pugazhjs9&show_icons=true&hide_border=true&theme=github_dark"/>
-    <img src="https://github-readme-stats.vercel.app/api?username=pugazhjs9&show_icons=true&hide_border=true" alt="GitHub at a glance" width="49%"/>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/overview-dark.svg"/>
+    <img src="assets/overview-light.svg" alt="GitHub at a glance" width="49%"/>
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=pugazhjs9&layout=compact&hide_border=true&theme=github_dark"/>
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pugazhjs9&layout=compact&hide_border=true" alt="Languages by repository" width="49%"/>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"/>
+    <img src="assets/languages-light.svg" alt="Languages by code size" width="49%"/>
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=pugazhjs9&hide_border=true&theme=github-compact"/>
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=pugazhjs9&hide_border=true&theme=minimal" alt="Contribution activity" width="100%"/>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"/>
+    <img src="assets/activity-light.svg" alt="Contributions per week, last 12 months" width="100%"/>
   </picture>
 </p>
+
+<sub>These cards are rebuilt every day by a GitHub Action from the GitHub API.</sub>
 
 ### Achievements
 
